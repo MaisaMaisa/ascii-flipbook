@@ -1,0 +1,10 @@
+pre{
+    color: red;
+}
+
+.ascii-ctn-01{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    color: blue;
+}
